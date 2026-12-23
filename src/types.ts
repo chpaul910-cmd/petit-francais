@@ -1,19 +1,47 @@
-export type Phrase = {
+export type Word = {
   id: string
+  no: number
+  cat: string
+  zh: string
+  french: string
+  ipa: string
+  phonetic: string
+  note: string
+  speak: string
+  audio: string
+  birthday: boolean
+}
+
+export type ModelSentence = {
   french: string
   zh: string
   ipa: string
   phonetic: string
-  tip: string
+  speak: string
   audio: string
 }
 
 export type Lesson = {
   day: number
   title: string
-  subtitle: string
   intro: string
-  phrases: Phrase[]
+  reviewDay: boolean
+  birthday: boolean
+  wordIds: string[]
+  reviewIds: string[]
+  task: string
+  model: ModelSentence
+}
+
+export type Expression = {
+  id: string
+  kind: string
+  zh: string
+  pattern: string
+  example: string
+  exampleZh: string
+  speak: string
+  audio: string
 }
 
 export type LessonRecord = {
@@ -22,14 +50,17 @@ export type LessonRecord = {
 }
 
 export type ProgressState = {
-  version: 1
+  version: 2
   totalSessions: number
   completedLessons: Record<string, LessonRecord>
   streak: number
   lastStudyDate: string | null
-  learnedPhraseIds: string[]
+  learnedWordIds: string[]
+  migratedFromV1: boolean
 }
 
-export type TabId = 'today' | 'lessons' | 'review' | 'me'
+export type TabId = 'today' | 'lessons' | 'words' | 'review' | 'me'
 
 export type ReviewMode = 'cards' | 'listen' | 'vocab'
+
+export type WordListMode = 'vocab' | 'expr'

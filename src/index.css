@@ -309,7 +309,7 @@ button {
   width: min(720px, 100%);
   height: var(--nav-h);
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(5, 1fr);
   background: rgba(255, 250, 242, 0.94);
   border-top: 1px solid var(--line);
   backdrop-filter: blur(12px);
@@ -438,6 +438,16 @@ button {
 .file-input {
   width: 100%;
   margin-top: 8px;
+}
+
+.sentence-box {
+  width: 100%;
+  margin-top: 8px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 10px;
+  background: #fff;
+  resize: vertical;
 }
 
 .welcome-note {

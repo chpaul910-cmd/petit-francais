@@ -1,0 +1,282 @@
+[
+  {
+    "id": "e-01",
+    "kind": "現在",
+    "zh": "我是～（身分、心情）",
+    "pattern": "Je suis …",
+    "example": "Je suis pharmacien.",
+    "exampleZh": "我是藥師。",
+    "speak": "Je suis pharmacien.",
+    "audio": "clip-498d663ef8a2.mp3"
+  },
+  {
+    "id": "e-02",
+    "kind": "現在",
+    "zh": "我的名字是～",
+    "pattern": "Je m’appelle …",
+    "example": "Je m’appelle Paul.",
+    "exampleZh": "我叫 Paul。",
+    "speak": "Je m’appelle Paul.",
+    "audio": "clip-8261354be4c6.mp3"
+  },
+  {
+    "id": "e-03",
+    "kind": "現在",
+    "zh": "我做～（動詞）",
+    "pattern": "主語 ＋ 動詞變化",
+    "example": "Je travaille dans une clinique.",
+    "exampleZh": "我在診所工作。",
+    "speak": "Je travaille dans une clinique.",
+    "audio": "clip-9eaeb594aa33.mp3"
+  },
+  {
+    "id": "e-04",
+    "kind": "現在",
+    "zh": "我正在做～",
+    "pattern": "être en train de ＋ 動詞原形",
+    "example": "Je suis en train de monter une vidéo.",
+    "exampleZh": "我正在剪影片。",
+    "speak": "Je suis en train de monter une vidéo.",
+    "audio": "clip-09a898417646.mp3"
+  },
+  {
+    "id": "e-05",
+    "kind": "現在",
+    "zh": "我會～／能～",
+    "pattern": "pouvoir ＋ 動詞原形",
+    "example": "Je peux parler un peu français.",
+    "exampleZh": "我會說一點法文。",
+    "speak": "Je peux parler un peu français.",
+    "audio": "clip-0487eb4406c4.mp3"
+  },
+  {
+    "id": "e-06",
+    "kind": "現在",
+    "zh": "我喜歡做～",
+    "pattern": "aimer ＋ 動詞原形",
+    "example": "J’aime filmer et monter des vidéos.",
+    "exampleZh": "我喜歡拍片和剪片。",
+    "speak": "J’aime filmer et monter des vidéos.",
+    "audio": "clip-79d07b1cdaeb.mp3"
+  },
+  {
+    "id": "e-07",
+    "kind": "過去",
+    "zh": "（以前）是～",
+    "pattern": "imparfait：j’étais",
+    "example": "Avant, j’étais étudiant.",
+    "exampleZh": "以前我是學生。",
+    "speak": "Avant, j’étais étudiant.",
+    "audio": "clip-a2af476cc728.mp3"
+  },
+  {
+    "id": "e-08",
+    "kind": "過去",
+    "zh": "做了～",
+    "pattern": "passé composé：avoir/être ＋ 過去分詞",
+    "example": "Hier, j’ai regardé un film.",
+    "exampleZh": "昨天我看了一部電影。",
+    "speak": "Hier, j’ai regardé un film.",
+    "audio": "clip-d2846f976502.mp3"
+  },
+  {
+    "id": "e-09",
+    "kind": "經驗",
+    "zh": "曾經做過～",
+    "pattern": "déjà ＋ passé composé",
+    "example": "J’ai déjà mangé ça.",
+    "exampleZh": "我吃過這個。",
+    "speak": "J’ai déjà mangé ça.",
+    "audio": "clip-c7984f7b4822.mp3"
+  },
+  {
+    "id": "e-10",
+    "kind": "經驗",
+    "zh": "曾經去過～",
+    "pattern": "être déjà allé(e) à",
+    "example": "Je suis déjà allé en France.",
+    "exampleZh": "我去過法國。",
+    "speak": "Je suis déjà allé en France.",
+    "audio": "clip-d6bd3a876bc6.mp3"
+  },
+  {
+    "id": "e-11",
+    "kind": "未來",
+    "zh": "打算／將要～",
+    "pattern": "aller ＋ 動詞原形",
+    "example": "Demain, je vais travailler.",
+    "exampleZh": "明天我要上班。",
+    "speak": "Demain, je vais travailler.",
+    "audio": "clip-034f47e442e4.mp3"
+  },
+  {
+    "id": "e-12",
+    "kind": "疑問",
+    "zh": "你是～嗎？",
+    "pattern": "Tu es … ? / Vous êtes … ?",
+    "example": "Tu es taïwanais ?",
+    "exampleZh": "你是台灣人嗎？",
+    "speak": "Tu es taïwanais ?",
+    "audio": "clip-1f4d9829803f.mp3"
+  },
+  {
+    "id": "e-13",
+    "kind": "疑問",
+    "zh": "你做～嗎？",
+    "pattern": "Tu ＋ 動詞 … ?",
+    "example": "Tu aimes le cinéma ?",
+    "exampleZh": "你喜歡電影嗎？",
+    "speak": "Tu aimes le cinéma ?",
+    "audio": "clip-bcbc58cf52eb.mp3"
+  },
+  {
+    "id": "e-14",
+    "kind": "疑問",
+    "zh": "你曾經做過～嗎？",
+    "pattern": "Tu as déjà … ?",
+    "example": "Tu es déjà allé à Paris ?",
+    "exampleZh": "你去過巴黎嗎？",
+    "speak": "Tu es déjà allé à Paris ?",
+    "audio": "clip-5916e13f8f7c.mp3"
+  },
+  {
+    "id": "e-15",
+    "kind": "疑問",
+    "zh": "你做什麼（何時、哪裡、怎麼）？",
+    "pattern": "Qu’est-ce que / Quand / Où / Comment … ?",
+    "example": "Qu’est-ce que tu fais aujourd’hui ?",
+    "exampleZh": "你今天做什麼？",
+    "speak": "Qu’est-ce que tu fais aujourd’hui ?",
+    "audio": "clip-93908042a6ff.mp3"
+  },
+  {
+    "id": "e-16",
+    "kind": "否定",
+    "zh": "不是～",
+    "pattern": "ne … pas（口語常省略 ne）",
+    "example": "Je ne suis pas français.",
+    "exampleZh": "我不是法國人。",
+    "speak": "Je ne suis pas français.",
+    "audio": "clip-76a1d3d7205f.mp3"
+  },
+  {
+    "id": "e-17",
+    "kind": "否定",
+    "zh": "不做～",
+    "pattern": "ne ＋ 動詞 ＋ pas",
+    "example": "Je ne comprends pas.",
+    "exampleZh": "我不懂。",
+    "speak": "Je ne comprends pas.",
+    "audio": "clip-714e6aa5d25a.mp3"
+  },
+  {
+    "id": "e-18",
+    "kind": "否定",
+    "zh": "不會／不能～",
+    "pattern": "ne peux pas ＋ 動詞原形",
+    "example": "Je ne peux pas venir demain.",
+    "exampleZh": "我明天不能來。",
+    "speak": "Je ne peux pas venir demain.",
+    "audio": "clip-91d98c090a14.mp3"
+  },
+  {
+    "id": "e-19",
+    "kind": "否定",
+    "zh": "從來沒做過～",
+    "pattern": "ne … jamais",
+    "example": "Je ne suis jamais allé en France.",
+    "exampleZh": "我從沒去過法國。",
+    "speak": "Je ne suis jamais allé en France.",
+    "audio": "clip-21a7f3e19b5c.mp3"
+  },
+  {
+    "id": "e-20",
+    "kind": "否定",
+    "zh": "不必～",
+    "pattern": "ne pas avoir besoin de ＋ 動詞原形",
+    "example": "Tu n’as pas besoin de venir.",
+    "exampleZh": "你不用來。",
+    "speak": "Tu n’as pas besoin de venir.",
+    "audio": "clip-efa3abbf3bfe.mp3"
+  },
+  {
+    "id": "e-21",
+    "kind": "條件／時間",
+    "zh": "如果～，就～",
+    "pattern": "Si …, …",
+    "example": "Si tu veux, on peut manger ensemble.",
+    "exampleZh": "如果你想，我們可以一起吃飯。",
+    "speak": "Si tu veux, on peut manger ensemble.",
+    "audio": "clip-a5c42352203f.mp3"
+  },
+  {
+    "id": "e-22",
+    "kind": "條件／時間",
+    "zh": "當～的時候",
+    "pattern": "Quand …, …",
+    "example": "Quand je travaille la nuit, je suis fatigué.",
+    "exampleZh": "我上夜班的時候很累。",
+    "speak": "Quand je travaille la nuit, je suis fatigué.",
+    "audio": "clip-b35686e6477b.mp3"
+  },
+  {
+    "id": "e-23",
+    "kind": "請求／提議",
+    "zh": "請～",
+    "pattern": "Vous pouvez … ? / S’il vous plaît",
+    "example": "Vous pouvez parler plus lentement, s’il vous plaît ?",
+    "exampleZh": "可以請您說慢一點嗎？",
+    "speak": "Vous pouvez parler plus lentement, s’il vous plaît ?",
+    "audio": "clip-bf758d91c670.mp3"
+  },
+  {
+    "id": "e-24",
+    "kind": "請求／提議",
+    "zh": "我們一起～吧",
+    "pattern": "On ＋ 動詞 ?",
+    "example": "On y va ?",
+    "exampleZh": "我們走吧？",
+    "speak": "On y va ?",
+    "audio": "clip-ec427fd4e688.mp3"
+  },
+  {
+    "id": "e-25",
+    "kind": "意見／感想",
+    "zh": "我覺得～",
+    "pattern": "Je pense que …",
+    "example": "Je pense que c’est très intéressant.",
+    "exampleZh": "我覺得這非常有趣。",
+    "speak": "Je pense que c’est très intéressant.",
+    "audio": "clip-a9b6dec4d190.mp3"
+  },
+  {
+    "id": "e-26",
+    "kind": "意見／感想",
+    "zh": "我想要～",
+    "pattern": "vouloir ＋ 動詞原形",
+    "example": "Je veux apprendre le français.",
+    "exampleZh": "我想學法文。",
+    "speak": "Je veux apprendre le français.",
+    "audio": "clip-effdf365f9db.mp3"
+  },
+  {
+    "id": "e-27",
+    "kind": "意見／感想",
+    "zh": "我必須～",
+    "pattern": "devoir ＋ 動詞原形",
+    "example": "Je dois travailler ce soir.",
+    "exampleZh": "我今晚必須上班。",
+    "speak": "Je dois travailler ce soir.",
+    "audio": "clip-00f289a267bd.mp3"
+  },
+  {
+    "id": "e-28",
+    "kind": "意見／感想",
+    "zh": "做～是○○的",
+    "pattern": "C’est ＋ 形容詞 ＋ de ＋ 動詞原形",
+    "example": "C’est facile d’apprendre le français un peu chaque jour.",
+    "exampleZh": "每天學一點法文很簡單。",
+    "speak": "C’est facile d’apprendre le français un peu chaque jour.",
+    "audio": "clip-700680dfcd3c.mp3"
+  }
+]

@@ -1,0 +1,1187 @@
+[
+  {
+    "day": 1,
+    "title": "打招呼",
+    "intro": "今天先記住三句最常用的招呼。看中文、聽法文、跟著念，開口就算完成。",
+    "reviewDay": false,
+    "birthday": false,
+    "wordIds": [
+      "w-012",
+      "w-017",
+      "w-015"
+    ],
+    "reviewIds": [],
+    "task": "跟自己打一次招呼：先說 Bonjour，再說 Merci，最後說 Au revoir。",
+    "model": {
+      "french": "Bonjour ! Merci. Au revoir !",
+      "zh": "你好！謝謝。再見！",
+      "ipa": "/bɔ̃.ʒuʁ mɛʁ.si o ʁə.vwaʁ/",
+      "phonetic": "蹦——如赫，咩赫——西。歐 赫——瓦赫",
+      "speak": "Bonjour ! Merci. Au revoir !",
+      "audio": "clip-3e29ec1ad010.mp3"
+    }
+  },
+  {
+    "day": 2,
+    "title": "常用語句",
+    "intro": "今天學四個回應：是、否、好厲害、真可惜。聽到消息時就能接話。",
+    "reviewDay": false,
+    "birthday": false,
+    "wordIds": [
+      "w-001",
+      "w-002",
+      "w-003",
+      "w-004"
+    ],
+    "reviewIds": [
+      "w-012",
+      "w-017",
+      "w-015"
+    ],
+    "task": "聽到好消息說 Super !，聽到壞消息說 C'est dommage !",
+    "model": {
+      "french": "Super ! C'est dommage !",
+      "zh": "好厲害！真可惜！",
+      "ipa": "/sy.pɛʁ sɛ dɔ.maʒ/",
+      "phonetic": "須——佩赫！塞 豆——瑪日！",
+      "speak": "Super ! C'est dommage !",
+      "audio": "clip-c0192229ae0d.mp3"
+    }
+  },
+  {
+    "day": 3,
+    "title": "常用語句＋打招呼",
+    "intro": "今天練習聽懂之後的回應，並補上晚上的招呼。Au revoir 再複習一次。",
+    "reviewDay": false,
+    "birthday": false,
+    "wordIds": [
+      "w-005",
+      "w-006",
+      "w-014"
+    ],
+    "reviewIds": [
+      "w-015"
+    ],
+    "task": "想像對方說一件事，用 Ah bon ? 或 Ah, d'accord ! 回應。",
+    "model": {
+      "french": "Ah bon ? Ah, d'accord !",
+      "zh": "是這樣嗎？原來如此！",
+      "ipa": "/a bɔ̃ a da.kɔʁ/",
+      "phonetic": "阿 蹦？阿 達——扣赫！",
+      "speak": "Ah bon ? Ah, d'accord !",
+      "audio": "clip-7a0118a270dc.mp3"
+    }
+  },
+  {
+    "day": 4,
+    "title": "禮貌用語",
+    "intro": "問路、請人幫忙之前，先把禮貌用語放在嘴邊。",
+    "reviewDay": false,
+    "birthday": false,
+    "wordIds": [
+      "w-016",
+      "w-018",
+      "w-020",
+      "w-019"
+    ],
+    "reviewIds": [
+      "w-004",
+      "w-005",
+      "w-006",
+      "w-014"
+    ],
+    "task": "練習一組問候：Ça va ? — Ça va bien, merci. Et toi ?",
+    "model": {
+      "french": "Ça va ? Ça va bien, merci. Et toi ?",
+      "zh": "一切好嗎？很好，謝謝。你呢？",
+      "ipa": "/sa va sa va bjɛ̃ mɛʁ.si e twa/",
+      "phonetic": "薩 瓦？薩 瓦 邊，咩赫——西。ㄟ 特瓦？",
+      "speak": "Ça va ? Ça va bien, merci. Et toi ?",
+      "audio": "clip-6717b714ac18.mp3"
+    }
+  },
+  {
+    "day": 5,
+    "title": "午安與晚上",
+    "intro": "法文白天都用 Bonjour。晚上見面用 Bonsoir，睡前才說 Bonne nuit。",
+    "reviewDay": false,
+    "birthday": false,
+    "wordIds": [
+      "w-013",
+      "w-035",
+      "w-034",
+      "x-bonne-nuit"
+    ],
+    "reviewIds": [
+      "w-016",
+      "w-018",
+      "w-020",
+      "w-019"
+    ],
+    "task": "晚上遇到朋友：Salut ! Ça va ?",
+    "model": {
+      "french": "Salut ! Ça va ?",
+      "zh": "嗨！一切好嗎？",
+      "ipa": "/sa.ly sa va/",
+      "phonetic": "薩——呂！薩 瓦？",
+      "speak": "Salut ! Ça va ?",
+      "audio": "clip-c6ee99fb97a7.mp3"
+    }
+  },
+  {
+    "day": 6,
+    "title": "自我介紹 1",
+    "intro": "今天把名字說出來。先用 Paul 練習，之後可以換成你的名字。",
+    "reviewDay": false,
+    "birthday": false,
+    "wordIds": [
+      "w-007",
+      "w-008"
+    ],
+    "reviewIds": [
+      "w-013",
+      "w-035",
+      "w-034",
+      "x-bonne-nuit"
+    ],
+    "task": "說出完整的：Bonjour ! Je m'appelle Paul. Enchanté !",
+    "model": {
+      "french": "Bonjour ! Je m'appelle Paul. Enchanté !",
+      "zh": "你好！我叫 Paul。很高興認識你！",
+      "ipa": "/bɔ̃.ʒuʁ ʒə ma.pɛl pɔl ɑ̃.ʃɑ̃.te/",
+      "phonetic": "蹦——如赫！熱 瑪——佩勒 波勒。昂——賞——貼！",
+      "speak": "Bonjour ! Je m'appelle Paul. Enchanté !",
+      "audio": "clip-d87e704d53cf.mp3"
+    }
+  },
+  {
+    "day": 7,
+    "title": "自我介紹 2",
+    "intro": "今天加上來自哪裡、以及自己是哪裡人。",
+    "reviewDay": false,
+    "birthday": false,
+    "wordIds": [
+      "w-009",
+      "w-124"
+    ],
+    "reviewIds": [
+      "w-034",
+      "x-bonne-nuit",
+      "w-007",
+      "w-008"
+    ],
+    "task": "Je m'appelle Paul. Je viens de Taïwan.",
+    "model": {
+      "french": "Je m'appelle Paul. Je viens de Taïwan.",
+      "zh": "我叫 Paul。我來自台灣。",
+      "ipa": "/ʒə ma.pɛl pɔl ʒə vjɛ̃ də taj.wan/",
+      "phonetic": "熱 瑪——佩勒 波勒。熱 維央 德 台灣。",
+      "speak": "Je m'appelle Paul. Je viens de Taïwan",
+      "audio": "clip-2c71f426695c.mp3"
+    }
+  },
+  {
+    "day": 8,
+    "title": "自我介紹 3",
+    "intro": "今天介紹工作。句子可以長一點，慢慢說就好。",
+    "reviewDay": false,
+    "birthday": false,
+    "wordIds": [
+      "w-010",
+      "w-206"
+    ],
+    "reviewIds": [
+      "w-007",
+      "w-008",
+      "w-009",
+      "w-124"
+    ],
+    "task": "把名字、國家、工作連成三句。",
+    "model": {
+      "french": "Je m'appelle Paul. Je viens de Taïwan. Je travaille comme pharmacien dans une clinique.",
+      "zh": "我叫 Paul。我來自台灣。我在診所當藥師。",
+      "ipa": "/ʒə ma.pɛl pɔl ʒə vjɛ̃ də taj.wan ʒə tʁa.vaj kɔm faʁ.ma.sjɛ̃ dɑ̃.z‿yn kli.nik/",
+      "phonetic": "熱 瑪——佩勒 波勒。熱 維央 德 台灣。熱 特哈——外 扣姆 法——瑪——西安 當 雲 克里——尼克。",
+      "speak": "Je m'appelle Paul. Je viens de Taïwan. Je travaille comme pharmacien dans une clinique",
+      "audio": "clip-5552837b6aac.mp3"
+    }
+  },
+  {
+    "day": 9,
+    "title": "自我介紹 4",
+    "intro": "今天補上興趣。四句自我介紹可以一次說完，大約 30 秒。",
+    "reviewDay": false,
+    "birthday": false,
+    "wordIds": [
+      "w-011",
+      "w-207"
+    ],
+    "reviewIds": [
+      "w-009",
+      "w-124",
+      "w-010",
+      "w-206"
+    ],
+    "task": "四句自我介紹一次說完。",
+    "model": {
+      "french": "Bonjour ! Je m'appelle Paul. Je viens de Taïwan. Je travaille comme pharmacien dans une clinique. J'aime filmer et monter des vidéos.",
+      "zh": "你好！我叫 Paul。我來自台灣。我在診所當藥師。我喜歡拍片和剪片。",
+      "ipa": "/bɔ̃.ʒuʁ ʒə ma.pɛl pɔl/",
+      "phonetic": "先一句一句說，再說完整段。",
+      "speak": "Bonjour ! Je m'appelle Paul. Je viens de Taïwan. Je travaille comme pharmacien dans une clinique. J'aime filmer et monter des vidéos",
+      "audio": "clip-ecfa9c5b811f.mp3"
+    }
+  },
+  {
+    "day": 10,
+    "title": "主語",
+    "intro": "主語是組句的開頭。今天先記 je、tu、il、elle、nous。",
+    "reviewDay": false,
+    "birthday": false,
+    "wordIds": [
+      "w-021",
+      "w-024",
+      "w-026",
+      "w-027",
+      "w-029"
+    ],
+    "reviewIds": [
+      "w-010",
+      "w-206",
+      "w-011",
+      "w-207"
+    ],
+    "task": "用 je / tu / il 各說一句：Je suis… / Tu es… / Il est…",
+    "model": {
+      "french": "Je suis pharmacien. Tu es gentil. Il est content.",
+      "zh": "我是藥師。你很親切。他很開心。",
+      "ipa": "/ʒə sɥi faʁ.ma.sjɛ̃ ty ɛ ʒɑ̃.ti il ɛ kɔ̃.tɑ̃/",
+      "phonetic": "熱 隨 法——瑪——西安。居 艾 讓——替。伊勒 艾 空——湯。",
+      "speak": "Je suis pharmacien. Tu es gentil. Il est content",
+      "audio": "clip-fca9208cd9bd.mp3"
+    }
+  },
+  {
+    "day": 11,
+    "title": "所有格",
+    "intro": "我的、你的、他的，要跟著後面名詞的性別和單複數變化。",
+    "reviewDay": false,
+    "birthday": false,
+    "wordIds": [
+      "w-023",
+      "w-025",
+      "w-028"
+    ],
+    "reviewIds": [
+      "w-024",
+      "w-026",
+      "w-027",
+      "w-029"
+    ],
+    "task": "說出 ma mère、mon père、mes amis。",
+    "model": {
+      "french": "ma mère, mon père, mes amis",
+      "zh": "我的媽媽、我的爸爸、我的朋友們",
+      "ipa": "/ma mɛʁ mɔ̃ pɛʁ me.z‿a.mi/",
+      "phonetic": "瑪 咩赫，蒙 佩赫，梅 札——米",
+      "speak": "ma mère, mon père, mes amis",
+      "audio": "clip-17ee6e183d7c.mp3"
+    }
+  },
+  {
+    "day": 12,
+    "title": "「是」與這個那個",
+    "intro": "être 是「是」。指東西時，單獨用 ça，放在名詞前用 ce / cette。",
+    "reviewDay": false,
+    "birthday": false,
+    "wordIds": [
+      "w-061",
+      "w-030",
+      "w-031"
+    ],
+    "reviewIds": [
+      "w-029"
+    ],
+    "task": "C'est ma mère. Je prends ça.",
+    "model": {
+      "french": "C'est ma mère. Je prends ça.",
+      "zh": "這是我媽媽。我要這個。",
+      "ipa": "/sɛ ma mɛʁ ʒə pʁɑ̃ sa/",
+      "phonetic": "塞 瑪 咩赫。熱 普杭 薩。",
+      "speak": "C'est ma mère. Je prends ça",
+      "audio": "clip-3e61da3c71f0.mp3"
+    }
+  },
+  {
+    "day": 13,
+    "title": "時間與地點 1",
+    "intro": "這裡、那裡，以及今天、明天、昨天。",
+    "reviewDay": false,
+    "birthday": false,
+    "wordIds": [
+      "w-036",
+      "w-038",
+      "w-040",
+      "w-042",
+      "w-044"
+    ],
+    "reviewIds": [
+      "w-028",
+      "w-061",
+      "w-030",
+      "w-031"
+    ],
+    "task": "Aujourd'hui, je travaille.",
+    "model": {
+      "french": "Aujourd'hui, je travaille.",
+      "zh": "今天我要工作。",
+      "ipa": "/o.ʒuʁ.dɥi ʒə tʁa.vaj/",
+      "phonetic": "歐——如赫——對，熱 特哈——外。",
+      "speak": "Aujourd'hui, je travaille",
+      "audio": "clip-862aa963894a.mp3"
+    }
+  },
+  {
+    "day": 14,
+    "title": "時間與地點 2",
+    "intro": "今天是每週複習日。先記現在、日、週、月、年，再抽幾個舊字自問自答。",
+    "reviewDay": true,
+    "birthday": false,
+    "wordIds": [
+      "w-045",
+      "w-037",
+      "w-039",
+      "w-041",
+      "w-043"
+    ],
+    "reviewIds": [
+      "w-061",
+      "w-030",
+      "w-031",
+      "w-036",
+      "w-038",
+      "w-040",
+      "w-042",
+      "w-044"
+    ],
+    "task": "把 Day 2～13 的字隨機抽幾個，看中文說法文，再用其中兩個組一句。",
+    "model": {
+      "french": "Maintenant, j'ai une semaine.",
+      "zh": "現在，我有一週。",
+      "ipa": "/mɛ̃t.nɑ̃ ʒe yn sə.mɛn/",
+      "phonetic": "曼特——囊，熱 雲 瑟——麥恩。",
+      "speak": "Maintenant, j'ai une semaine",
+      "audio": "clip-039744147917.mp3"
+    }
+  },
+  {
+    "day": 15,
+    "title": "數字",
+    "intro": "先記一、二、三，以及自己的年齡。表上的年齡是 37，你可以換成自己的歲數。",
+    "reviewDay": false,
+    "birthday": false,
+    "wordIds": [
+      "w-046",
+      "w-048",
+      "w-050",
+      "w-047"
+    ],
+    "reviewIds": [
+      "w-037",
+      "w-039",
+      "w-041",
+      "w-043"
+    ],
+    "task": "說出自己的年齡：J'ai … ans.",
+    "model": {
+      "french": "J'ai trente-sept ans.",
+      "zh": "我三十七歲。",
+      "ipa": "/ʒe tʁɑ̃t.sɛ.t‿ɑ̃/",
+      "phonetic": "熱 特杭特——賽 湯。",
+      "speak": "J'ai trente-sept ans",
+      "audio": "clip-313bfb3fe634.mp3"
+    }
+  },
+  {
+    "day": 16,
+    "title": "生日",
+    "intro": "生日的月份和日期要由你自己填。這裡不預設任何日期。",
+    "reviewDay": false,
+    "birthday": true,
+    "wordIds": [
+      "w-049",
+      "w-051"
+    ],
+    "reviewIds": [
+      "w-046",
+      "w-048",
+      "w-050",
+      "w-047"
+    ],
+    "task": "填入你的生日，再說：Mon anniversaire est le …（填入你的生日）",
+    "model": {
+      "french": "Mon anniversaire est le …",
+      "zh": "我的生日是……（填入你的生日）",
+      "ipa": "/mɔ̃.n‿a.ni.vɛʁ.sɛʁ ɛ lə/",
+      "phonetic": "蒙 納——尼——維赫——塞赫 艾 勒……",
+      "speak": "Mon anniversaire",
+      "audio": "clip-0e5c4a2f7a87.mp3"
+    }
+  },
+  {
+    "day": 17,
+    "title": "動詞：去、來",
+    "intro": "aller 和 venir 很常用。先記原形，再記 je 的說法。",
+    "reviewDay": false,
+    "birthday": false,
+    "wordIds": [
+      "w-052",
+      "w-054"
+    ],
+    "reviewIds": [
+      "w-046",
+      "w-048",
+      "w-050",
+      "w-047"
+    ],
+    "task": "Je vais à la gare.",
+    "model": {
+      "french": "Je vais à la gare.",
+      "zh": "我去車站。",
+      "ipa": "/ʒə vɛ.z‿a la ɡaʁ/",
+      "phonetic": "熱 維 札 拉 嘎赫。",
+      "speak": "Je vais à la gare",
+      "audio": "clip-f011600d7f84.mp3"
+    }
+  },
+  {
+    "day": 18,
+    "title": "動詞：有、是",
+    "intro": "avoir 是「有」，être 是「是」。兩句放在一起就能介紹人。",
+    "reviewDay": false,
+    "birthday": false,
+    "wordIds": [
+      "w-053",
+      "w-061"
+    ],
+    "reviewIds": [
+      "w-050",
+      "w-047",
+      "w-052",
+      "w-054"
+    ],
+    "task": "J'ai un ami. Il est gentil.",
+    "model": {
+      "french": "J'ai un ami. Il est gentil.",
+      "zh": "我有一個朋友。他很親切。",
+      "ipa": "/ʒe œ̃.n‿a.mi il ɛ ʒɑ̃.ti/",
+      "phonetic": "熱 安 納——米。伊勒 艾 讓——替。",
+      "speak": "J'ai un ami. Il est gentil",
+      "audio": "clip-e83e2ceeb46c.mp3"
+    }
+  },
+  {
+    "day": 19,
+    "title": "動詞：住、工作",
+    "intro": "今天把住處和工作說出來。夜班也可以放進自己的句子。",
+    "reviewDay": false,
+    "birthday": false,
+    "wordIds": [
+      "w-056",
+      "w-070"
+    ],
+    "reviewIds": [
+      "w-047",
+      "w-052",
+      "w-054",
+      "w-053"
+    ],
+    "task": "J'habite à Taïwan. Je travaille la nuit.",
+    "model": {
+      "french": "J'habite à Taïwan. Je travaille la nuit.",
+      "zh": "我住在台灣。我上夜班。",
+      "ipa": "/ʒa.bit a taj.wan ʒə tʁa.vaj la nɥi/",
+      "phonetic": "熱——比特 阿 台灣。熱 特哈——外 拉 女伊。",
+      "speak": "J'habite à Taïwan. Je travaille la nuit",
+      "audio": "clip-7be1511c680c.mp3"
+    }
+  },
+  {
+    "day": 20,
+    "title": "動詞：吃、喝、看",
+    "intro": "voir 是看見，regarder 是觀看。今天一起記。",
+    "reviewDay": false,
+    "birthday": false,
+    "wordIds": [
+      "w-058",
+      "w-055"
+    ],
+    "reviewIds": [
+      "w-054",
+      "w-053",
+      "w-056",
+      "w-070"
+    ],
+    "task": "Je regarde un film.",
+    "model": {
+      "french": "Je regarde un film.",
+      "zh": "我看一部電影。",
+      "ipa": "/ʒə ʁə.ɡaʁd œ̃ film/",
+      "phonetic": "熱 赫——嘎赫德 安 菲勒姆。",
+      "speak": "Je regarde un film",
+      "audio": "clip-6ded003c4545.mp3"
+    }
+  },
+  {
+    "day": 21,
+    "title": "動詞：起床、睡覺、回去",
+    "intro": "今天是每週複習日。用三個動詞說出自己一天的作息。",
+    "reviewDay": true,
+    "birthday": false,
+    "wordIds": [
+      "w-060",
+      "w-062",
+      "w-087"
+    ],
+    "reviewIds": [
+      "w-047",
+      "w-052",
+      "w-054",
+      "w-053",
+      "w-056",
+      "w-070",
+      "w-058",
+      "w-055"
+    ],
+    "task": "說出自己一天的作息三句。",
+    "model": {
+      "french": "Je me lève. Je travaille. Je rentre et je dors.",
+      "zh": "我起床。我工作。我回家然後睡覺。",
+      "ipa": "/ʒə mə lɛv ʒə tʁa.vaj ʒə ʁɑ̃tʁ e ʒə dɔʁ/",
+      "phonetic": "熱 默 萊ㄨ。熱 特哈——外。熱 杭特赫 ㄟ 熱 豆赫。",
+      "speak": "Je me lève. Je travaille. Je rentre et je dors",
+      "audio": "clip-469cb99abb56.mp3"
+    }
+  },
+  {
+    "day": 22,
+    "title": "動詞：說、說話、了解",
+    "intro": "parler 是說話，dire 是說出某句話，comprendre 是了解。",
+    "reviewDay": false,
+    "birthday": false,
+    "wordIds": [
+      "w-068",
+      "w-066",
+      "w-065"
+    ],
+    "reviewIds": [
+      "w-055",
+      "w-060",
+      "w-062",
+      "w-087"
+    ],
+    "task": "Je parle un peu français. Je ne comprends pas.",
+    "model": {
+      "french": "Je parle un peu français. Je ne comprends pas.",
+      "zh": "我會說一點法文。我不懂。",
+      "ipa": "/ʒə paʁl œ̃ pø fʁɑ̃.sɛ ʒə nə kɔ̃.pʁɑ̃ pa/",
+      "phonetic": "熱 帕赫勒 安 珀 夫杭——誰。熱 訥 空——普杭 帕。",
+      "speak": "Je parle un peu français. Je ne comprends pas",
+      "audio": "clip-b68bf2edaa7b.mp3"
+    }
+  },
+  {
+    "day": 23,
+    "title": "動詞：喜歡、知道",
+    "intro": "savoir 是知道事情，connaître 是認識人或地方。",
+    "reviewDay": false,
+    "birthday": false,
+    "wordIds": [
+      "w-071",
+      "w-072"
+    ],
+    "reviewIds": [
+      "w-087",
+      "w-068",
+      "w-066",
+      "w-065"
+    ],
+    "task": "J'aime la musique. Je ne sais pas.",
+    "model": {
+      "french": "J'aime la musique. Je ne sais pas.",
+      "zh": "我喜歡音樂。我不知道。",
+      "ipa": "/ʒɛm la my.zik ʒə nə sɛ pa/",
+      "phonetic": "熱姆 拉 女——齊克。熱 訥 ㄙㄟ 帕。",
+      "speak": "J'aime la musique. Je ne sais pas",
+      "audio": "clip-cc912ce49fb8.mp3"
+    }
+  },
+  {
+    "day": 24,
+    "title": "動詞：讀、寫、學習",
+    "intro": "三個和學習有關的動詞。每天一點點就很好。",
+    "reviewDay": false,
+    "birthday": false,
+    "wordIds": [
+      "w-067",
+      "w-078",
+      "w-083"
+    ],
+    "reviewIds": [
+      "w-066",
+      "w-065",
+      "w-071",
+      "w-072"
+    ],
+    "task": "J'étudie le français chaque jour.",
+    "model": {
+      "french": "J'étudie le français chaque jour.",
+      "zh": "我每天學法文。",
+      "ipa": "/ʒe.ty.di lə fʁɑ̃.sɛ ʃak ʒuʁ/",
+      "phonetic": "誰——居——低 勒 夫杭——誰 夏克 如赫。",
+      "speak": "J'étudie le français chaque jour",
+      "audio": "clip-355cf857c642.mp3"
+    }
+  },
+  {
+    "day": 25,
+    "title": "動詞：買、用、搭乘",
+    "intro": "出門、購物、搭車都會用到這三個動詞。",
+    "reviewDay": false,
+    "birthday": false,
+    "wordIds": [
+      "w-080",
+      "w-057",
+      "w-085"
+    ],
+    "reviewIds": [
+      "w-072",
+      "w-067",
+      "w-078",
+      "w-083"
+    ],
+    "task": "Je prends le train.",
+    "model": {
+      "french": "Je prends le train.",
+      "zh": "我搭火車。",
+      "ipa": "/ʒə pʁɑ̃ lə tʁɛ̃/",
+      "phonetic": "熱 普杭 勒 特漢。",
+      "speak": "Je prends le train",
+      "audio": "clip-265c302291b8.mp3"
+    }
+  },
+  {
+    "day": 26,
+    "title": "動詞：開始、結束、等待",
+    "intro": "今天是每週複習日。先記開始、結束、等待，再回頭看舊字。",
+    "reviewDay": true,
+    "birthday": false,
+    "wordIds": [
+      "w-082",
+      "w-084",
+      "w-076"
+    ],
+    "reviewIds": [
+      "w-071",
+      "w-072",
+      "w-067",
+      "w-078",
+      "w-083",
+      "w-080",
+      "w-057",
+      "w-085"
+    ],
+    "task": "用今天的一個動詞，加上以前學過的字，自己組一句。",
+    "model": {
+      "french": "J'attends le train.",
+      "zh": "我在等火車。",
+      "ipa": "/ʒa.tɑ̃ lə tʁɛ̃/",
+      "phonetic": "熱——湯 勒 特漢。",
+      "speak": "J'attends le train",
+      "audio": "clip-84d0ea8b1429.mp3"
+    }
+  },
+  {
+    "day": 27,
+    "title": "動詞：見面、幫助、進入",
+    "intro": "需要幫忙時，這句可以直接用。",
+    "reviewDay": false,
+    "birthday": false,
+    "wordIds": [
+      "w-074",
+      "w-069",
+      "w-073"
+    ],
+    "reviewIds": [
+      "w-085",
+      "w-082",
+      "w-084",
+      "w-076"
+    ],
+    "task": "Vous pouvez m'aider, s'il vous plaît ?",
+    "model": {
+      "french": "Vous pouvez m'aider, s'il vous plaît ?",
+      "zh": "可以請您幫我嗎？",
+      "ipa": "/vu pu.ve mɛ.de sil vu plɛ/",
+      "phonetic": "烏 普——ㄨㄟ 咩——爹，西勒 烏 普萊？",
+      "speak": "Vous pouvez m'aider, s'il vous plaît ?",
+      "audio": "clip-c68f6ab0da82.mp3"
+    }
+  },
+  {
+    "day": 28,
+    "title": "動詞：送、穿、記得",
+    "intro": "寄訊息、穿衣服、記得事情。",
+    "reviewDay": false,
+    "birthday": false,
+    "wordIds": [
+      "w-063",
+      "w-075",
+      "w-077"
+    ],
+    "reviewIds": [
+      "w-076",
+      "w-074",
+      "w-069",
+      "w-073"
+    ],
+    "task": "J'envoie un message.",
+    "model": {
+      "french": "J'envoie un message.",
+      "zh": "我寄一則訊息。",
+      "ipa": "/ʒɑ̃.vwa œ̃ me.saʒ/",
+      "phonetic": "讓——瓦 安 梅——薩日。",
+      "speak": "J'envoie un message",
+      "audio": "clip-b0c1abc5fda4.mp3"
+    }
+  },
+  {
+    "day": 29,
+    "title": "動詞：其他",
+    "intro": "變成、停止、覺得、聽到，以及和人說話。",
+    "reviewDay": false,
+    "birthday": false,
+    "wordIds": [
+      "w-081",
+      "w-079",
+      "w-086",
+      "w-059",
+      "w-064"
+    ],
+    "reviewIds": [
+      "w-073",
+      "w-063",
+      "w-075",
+      "w-077"
+    ],
+    "task": "Je pense que c'est bien.",
+    "model": {
+      "french": "Je pense que c'est bien.",
+      "zh": "我覺得這樣很好。",
+      "ipa": "/ʒə pɑ̃s kə sɛ bjɛ̃/",
+      "phonetic": "熱 龐斯 克 塞 邊。",
+      "speak": "Je pense que c'est bien",
+      "audio": "clip-6e3372cb92f1.mp3"
+    }
+  },
+  {
+    "day": 30,
+    "title": "形容詞：感覺",
+    "intro": "開心、累、忙、餓、難過。感覺可以直接說出來。",
+    "reviewDay": false,
+    "birthday": false,
+    "wordIds": [
+      "w-088",
+      "w-107",
+      "w-120",
+      "w-109",
+      "w-101"
+    ],
+    "reviewIds": [
+      "w-079",
+      "w-086",
+      "w-059",
+      "w-064"
+    ],
+    "task": "Je suis fatigué. J'ai faim.",
+    "model": {
+      "french": "Je suis fatigué. J'ai faim.",
+      "zh": "我累了。我餓了。",
+      "ipa": "/ʒə sɥi fa.ti.ɡe ʒe fɛ̃/",
+      "phonetic": "熱 隨 法——替——給。熱 凡。",
+      "speak": "Je suis fatigué. J'ai faim",
+      "audio": "clip-2d9b22974ee6.mp3"
+    }
+  },
+  {
+    "day": 31,
+    "title": "形容詞：評價",
+    "intro": "好、有趣、簡單、困難、重要。",
+    "reviewDay": false,
+    "birthday": false,
+    "wordIds": [
+      "w-113",
+      "w-116",
+      "w-104",
+      "w-102",
+      "w-112"
+    ],
+    "reviewIds": [
+      "w-107",
+      "w-120",
+      "w-109",
+      "w-101"
+    ],
+    "task": "C'est très intéressant !",
+    "model": {
+      "french": "C'est très intéressant !",
+      "zh": "這非常有趣！",
+      "ipa": "/sɛ tʁɛ.z‿ɛ̃.te.ʁɛ.sɑ̃/",
+      "phonetic": "塞 特黑 臧——爹——黑——桑！",
+      "speak": "C'est très intéressant !",
+      "audio": "clip-b0c831adce1d.mp3"
+    }
+  },
+  {
+    "day": 32,
+    "title": "形容詞：外觀",
+    "intro": "大、小、漂亮、好看、新的。形容詞要跟著名詞變化。",
+    "reviewDay": false,
+    "birthday": false,
+    "wordIds": [
+      "w-096",
+      "w-098",
+      "w-095",
+      "w-111"
+    ],
+    "reviewIds": [
+      "w-116",
+      "w-104",
+      "w-102",
+      "w-112"
+    ],
+    "task": "C'est une belle photo.",
+    "model": {
+      "french": "C'est une belle photo.",
+      "zh": "這是一張漂亮的照片。",
+      "ipa": "/sɛ.t‿yn bɛl fo.to/",
+      "phonetic": "塞 雲 貝勒 佛——豆。",
+      "speak": "C'est une belle photo",
+      "audio": "clip-01578722065c.mp3"
+    }
+  },
+  {
+    "day": 33,
+    "title": "形容詞：其他",
+    "intro": "貴、便宜、遠、近、熱、長。",
+    "reviewDay": false,
+    "birthday": false,
+    "wordIds": [
+      "w-099",
+      "w-097",
+      "w-103",
+      "w-105",
+      "w-100",
+      "w-093"
+    ],
+    "reviewIds": [
+      "w-096",
+      "w-098",
+      "w-095",
+      "w-111"
+    ],
+    "task": "C'est loin ?",
+    "model": {
+      "french": "C'est loin ?",
+      "zh": "很遠嗎？",
+      "ipa": "/sɛ lwɛ̃/",
+      "phonetic": "塞 路安？",
+      "speak": "C'est loin ?",
+      "audio": "clip-c327fcea066f.mp3"
+    }
+  },
+  {
+    "day": 34,
+    "title": "形容詞：時間與比較",
+    "intro": "不一樣、相似、第一、之前、之後、每一個。",
+    "reviewDay": false,
+    "birthday": false,
+    "wordIds": [
+      "w-110",
+      "w-118",
+      "w-117",
+      "w-119",
+      "w-121",
+      "w-115"
+    ],
+    "reviewIds": [
+      "w-103",
+      "w-105",
+      "w-100",
+      "w-093"
+    ],
+    "task": "la semaine prochaine",
+    "model": {
+      "french": "La semaine prochaine, je travaille.",
+      "zh": "下週我要工作。",
+      "ipa": "/la sə.mɛn pʁɔ.ʃɛn ʒə tʁa.vaj/",
+      "phonetic": "拉 瑟——麥恩 普侯——謝恩，熱 特哈——外。",
+      "speak": "La semaine prochaine, je travaille",
+      "audio": "clip-ba391aac7ce0.mp3"
+    }
+  },
+  {
+    "day": 35,
+    "title": "名詞：家人朋友",
+    "intro": "記名詞時連冠詞一起記。今天介紹家人。",
+    "reviewDay": false,
+    "birthday": false,
+    "wordIds": [
+      "w-123",
+      "w-125",
+      "w-135",
+      "w-137",
+      "w-140",
+      "w-130",
+      "w-166",
+      "w-155"
+    ],
+    "reviewIds": [
+      "w-117",
+      "w-119",
+      "w-121",
+      "w-115"
+    ],
+    "task": "Voici ma famille.",
+    "model": {
+      "french": "Voici ma famille.",
+      "zh": "這是我的家人。",
+      "ipa": "/vwa.si ma fa.mij/",
+      "phonetic": "瓦——西 瑪 法——米伊。",
+      "speak": "Voici ma famille",
+      "audio": "clip-20ce4ecefaaa.mp3"
+    }
+  },
+  {
+    "day": 36,
+    "title": "名詞：地方",
+    "intro": "車站、機場、旅館、餐廳、商店、家。",
+    "reviewDay": false,
+    "birthday": false,
+    "wordIds": [
+      "w-146",
+      "w-165",
+      "w-154",
+      "w-152",
+      "w-153",
+      "w-132"
+    ],
+    "reviewIds": [
+      "w-140",
+      "w-130",
+      "w-166",
+      "w-155"
+    ],
+    "task": "Où est la gare ?",
+    "model": {
+      "french": "Où est la gare ?",
+      "zh": "車站在哪裡？",
+      "ipa": "/u ɛ la ɡaʁ/",
+      "phonetic": "烏 艾 拉 嘎赫？",
+      "speak": "Où est la gare ?",
+      "audio": "clip-cefd252d8b72.mp3"
+    }
+  },
+  {
+    "day": 37,
+    "title": "名詞：交通與旅行",
+    "intro": "車、火車、飛機、照片、電影。",
+    "reviewDay": false,
+    "birthday": false,
+    "wordIds": [
+      "w-136",
+      "w-131",
+      "w-164",
+      "w-142",
+      "w-150"
+    ],
+    "reviewIds": [
+      "w-154",
+      "w-152",
+      "w-153",
+      "w-132"
+    ],
+    "task": "Je prends l'avion.",
+    "model": {
+      "french": "Je prends l'avion.",
+      "zh": "我搭飛機。",
+      "ipa": "/ʒə pʁɑ̃ la.vjɔ̃/",
+      "phonetic": "熱 普杭 拉——維昂。",
+      "speak": "Je prends l'avion",
+      "audio": "clip-b27cacf92aa3.mp3"
+    }
+  },
+  {
+    "day": 38,
+    "title": "名詞：日常",
+    "intro": "時間、水、書、音樂、錢、訊息、廁所。",
+    "reviewDay": false,
+    "birthday": false,
+    "wordIds": [
+      "w-151",
+      "w-157",
+      "w-163",
+      "w-162",
+      "w-149",
+      "w-159",
+      "w-161"
+    ],
+    "reviewIds": [
+      "w-131",
+      "w-164",
+      "w-142",
+      "w-150"
+    ],
+    "task": "Où sont les toilettes ?",
+    "model": {
+      "french": "Où sont les toilettes ?",
+      "zh": "廁所在哪裡？",
+      "ipa": "/u sɔ̃ le twa.lɛt/",
+      "phonetic": "烏 松 雷 特瓦——萊特？",
+      "speak": "Où sont les toilettes ?",
+      "audio": "clip-d0b0e97c7907.mp3"
+    }
+  },
+  {
+    "day": 39,
+    "title": "副詞",
+    "intro": "非常、一點、也、經常、也許、一起、只。",
+    "reviewDay": false,
+    "birthday": false,
+    "wordIds": [
+      "w-167",
+      "w-169",
+      "w-168",
+      "w-170",
+      "w-171",
+      "w-173",
+      "w-172"
+    ],
+    "reviewIds": [
+      "w-162",
+      "w-149",
+      "w-159",
+      "w-161"
+    ],
+    "task": "Je parle un peu français.",
+    "model": {
+      "french": "Je parle un peu français.",
+      "zh": "我會說一點法文。",
+      "ipa": "/ʒə paʁl œ̃ pø fʁɑ̃.sɛ/",
+      "phonetic": "熱 帕赫勒 安 珀 夫杭——誰。",
+      "speak": "Je parle un peu français",
+      "audio": "clip-7598db47e433.mp3"
+    }
+  },
+  {
+    "day": 40,
+    "title": "疑問詞",
+    "intro": "什麼、怎麼、何時、哪裡、為什麼、誰、哪個、多少、幾點。",
+    "reviewDay": false,
+    "birthday": false,
+    "wordIds": [
+      "w-180",
+      "w-181",
+      "w-182",
+      "w-184",
+      "w-186",
+      "w-188",
+      "w-190",
+      "w-183",
+      "w-187"
+    ],
+    "reviewIds": [
+      "w-170",
+      "w-171",
+      "w-173",
+      "w-172"
+    ],
+    "task": "Où est… ? C'est combien ?",
+    "model": {
+      "french": "Où est la gare ? C'est combien ?",
+      "zh": "車站在哪裡？這個多少錢？",
+      "ipa": "/u ɛ la ɡaʁ sɛ kɔ̃.bjɛ̃/",
+      "phonetic": "烏 艾 拉 嘎赫？塞 空——邊？",
+      "speak": "Où est la gare ? C'est combien ?",
+      "audio": "clip-42910b900184.mp3"
+    }
+  },
+  {
+    "day": 41,
+    "title": "連接詞與前置詞",
+    "intro": "和、或、但是、所以，以及 avec、pour、de、à、en。",
+    "reviewDay": false,
+    "birthday": false,
+    "wordIds": [
+      "w-194",
+      "w-191",
+      "w-192",
+      "w-193",
+      "w-195",
+      "w-196",
+      "w-198",
+      "w-197",
+      "w-201",
+      "w-204"
+    ],
+    "reviewIds": [
+      "w-188",
+      "w-190",
+      "w-183",
+      "w-187"
+    ],
+    "task": "Je vais à Paris avec ma famille. J'habite à Taïwan.",
+    "model": {
+      "french": "Je vais à Paris avec ma famille. J'habite à Taïwan.",
+      "zh": "我和家人去巴黎。我住在台灣。",
+      "ipa": "/ʒə vɛ.z‿a pa.ʁi a.vɛk ma fa.mij ʒa.bit a taj.wan/",
+      "phonetic": "熱 維 札 帕——希 阿——ㄨㄟ克 瑪 法——米伊。熱——比特 阿 台灣。",
+      "speak": "Je vais à Paris avec ma famille. J'habite à Taïwan",
+      "audio": "clip-a1fe79ca84ec.mp3"
+    }
+  },
+  {
+    "day": 42,
+    "title": "總複習＋自我介紹",
+    "intro": "最後一天，把核心字收回來，用 30 秒做一段完整自我介紹。句子不完美也沒關係。",
+    "reviewDay": true,
+    "birthday": false,
+    "wordIds": [
+      "w-012",
+      "w-008",
+      "w-009",
+      "w-124",
+      "w-010",
+      "w-011"
+    ],
+    "reviewIds": [
+      "w-192",
+      "w-193",
+      "w-195",
+      "w-196",
+      "w-198",
+      "w-197",
+      "w-201",
+      "w-204"
+    ],
+    "task": "用 30 秒做一段完整自我介紹。",
+    "model": {
+      "french": "Bonjour ! Je m'appelle Paul. Enchanté ! Je viens de Taïwan. Je suis taïwanais. Je travaille comme pharmacien dans une clinique. J'aime filmer et monter des vidéos. J'étudie le français.",
+      "zh": "你好！我叫 Paul。很高興認識你！我來自台灣。我是台灣人。我在診所當藥師。我喜歡拍片和剪片。我正在學法文。",
+      "ipa": "/bɔ̃.ʒuʁ ʒə ma.pɛl pɔl/",
+      "phonetic": "一段一段說，最後再連起來。",
+      "speak": "Bonjour ! Je m'appelle Paul. Enchanté ! Je viens de Taïwan. Je suis taïwanais. Je travaille comme pharmacien dans une clinique. J'aime filmer et monter des vidéos. J'étudie le français",
+      "audio": "clip-151bfb15ddcf.mp3"
+    }
+  }
+]
