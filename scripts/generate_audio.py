@@ -1,37 +1,42 @@
 #!/usr/bin/env python3
-"""Generate French MP3 files for every lesson phrase using edge-tts."""
+"""Generate French MP3s for the Akiyama course, reusing matching old clips."""
 
 from __future__ import annotations
 
 import asyncio
+import json
 import re
+import shutil
 from pathlib import Path
 
 import edge_tts
 
 ROOT = Path(__file__).resolve().parents[1]
-LESSONS = ROOT / "src" / "data" / "lessons.ts"
+MANIFEST = ROOT / "src" / "data" / "audio-manifest.json"
+OLD_LESSONS = ROOT / "src" / "data" / "lessons.ts"
 OUT_DIR = ROOT / "public" / "audio"
 VOICE = "fr-FR-DeniseNeural"
 RATE = "-8%"
 
-FRENCH_RE = re.compile(r"""french:\s*(['"])(.*?)\1""", re.S)
-AUDIO_RE = re.compile(r"""audio:\s*['"]([^'"]+)['"]""")
+
+def normalize(text: str) -> str:
+    text = text.lower().replace("’", "'")
+    text = re.sub(r"[^\wàâäéèêëïîôùûüçœæ' ]+", " ", text, flags=re.I)
+    return re.sub(r"\s+", " ", text).strip()
 
 
-def extract_pairs() -> list[tuple[str, str]]:
-    text = LESSONS.read_text(encoding="utf-8")
-    french_matches = FRENCH_RE.findall(text)
-    audio_matches = AUDIO_RE.findall(text)
-    if len(french_matches) != len(audio_matches):
-        raise SystemExit(
-            f"Mismatch: {len(french_matches)} french lines vs {len(audio_matches)} audio files"
-        )
-    pairs: list[tuple[str, str]] = []
-    for (_, french), audio in zip(french_matches, audio_matches, strict=True):
-        spoken = french.replace("\\'", "'").replace('\\"', '"')
-        pairs.append((spoken, audio))
-    return pairs
+def old_audio_map() -> dict[str, Path]:
+    if not OLD_LESSONS.exists():
+        return {}
+    source = OLD_LESSONS.read_text(encoding="utf-8")
+    french = re.findall(r"""french:\s*(['"])(.*?)\1""", source)
+    audio = re.findall(r"""audio:\s*['"]([^'"]+)['"]""", source)
+    mapping: dict[str, Path] = {}
+    for (_, text), filename in zip(french, audio, strict=False):
+        path = OUT_DIR / filename
+        if path.exists():
+            mapping[normalize(text.replace("\\'", "'"))] = path
+    return mapping
 
 
 async def synthesize(text: str, dest: Path) -> None:
@@ -41,28 +46,46 @@ async def synthesize(text: str, dest: Path) -> None:
 
 async def main() -> None:
     OUT_DIR.mkdir(parents=True, exist_ok=True)
-    pairs = extract_pairs()
-    print(f"Generating {len(pairs)} French audio files with {VOICE}…")
+    items = json.loads(MANIFEST.read_text(encoding="utf-8"))
+    reused = old_audio_map()
     semaphore = asyncio.Semaphore(6)
+    reused_count = 0
+    generated = 0
 
-    async def worker(text: str, filename: str) -> None:
+    async def worker(speak: str, filename: str) -> None:
+        nonlocal reused_count, generated
         dest = OUT_DIR / filename
+        if dest.exists() and dest.stat().st_size > 1000:
+            return
+        match = reused.get(normalize(speak))
+        if match:
+            shutil.copyfile(match, dest)
+            reused_count += 1
+            print(f"reuse {filename}: {speak}")
+            return
         async with semaphore:
             for attempt in range(4):
                 try:
-                    await synthesize(text, dest)
-                    if dest.stat().st_size < 1000:
+                    await synthesize(speak, dest)
+                    if dest.stat().st_size < 800:
                         raise RuntimeError(f"{filename} too small")
-                    print(f"  {filename}: {text}")
+                    generated += 1
+                    print(f"make {filename}: {speak}")
                     return
                 except Exception as exc:  # noqa: BLE001
                     if attempt == 3:
                         raise
-                    print(f"  retry {filename} after error: {exc}")
-                    await asyncio.sleep(1.5 * (attempt + 1))
+                    print(f"retry {filename}: {exc}")
+                    await asyncio.sleep(1.2 * (attempt + 1))
 
-    await asyncio.gather(*(worker(text, filename) for text, filename in pairs))
-    print(f"Done. Wrote {len(pairs)} files to {OUT_DIR}")
+    await asyncio.gather(*(worker(item["speak"], item["audio"]) for item in items))
+    keep = {item["audio"] for item in items}
+    removed = 0
+    for path in OUT_DIR.glob("*.mp3"):
+        if path.name not in keep:
+            path.unlink()
+            removed += 1
+    print(f"done reused={reused_count} generated={generated} removed_old={removed} total={len(keep)}")
 
 
 if __name__ == "__main__":
